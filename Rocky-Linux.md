@@ -1,2 +1,2 @@
 - Best CentOS alternative
-- Compatibility starts from CentOS 8. 
+- Compatibility starts from CentOS 8 and later
